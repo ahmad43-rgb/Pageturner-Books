@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classics - Pageturner Books</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="site-title">Pageturner Books</div>
+        <div class="site-tagline">Your Gateway to Literary Adventures</div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="fiction.html">Fiction</a>
+        <a href="nonfiction.html">Non-Fiction</a>
+        <a href="classics.html" class="active">Classics</a>
+        <a href="cart.html">Cart</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="page-banner"><h2>Classics</h2><p>Timeless works that have defined generations of readers and writers.</p></div>
+    <div class="section">
+      <h2 class="section-title">Classic Titles</h2>
+      <div class="book-grid">
+<div class="book-card"><img src="xavier_images/gatsby.jpg" alt="The Great Gatsby"><div class="book-card-body"><h3>The Great Gatsby</h3><p class="book-author">F. Scott Fitzgerald</p><p style="font-size:0.85rem;color:#6B6B6B;">A dazzling portrait of the Jazz Age and the impossible dream of reinvention.</p><div class="book-price">$12.99</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div><div class="book-card"><img src="xavier_images/frankenstein.jpg" alt="Frankenstein"><div class="book-card-body"><h3>Frankenstein</h3><p class="book-author">Mary Shelley</p><p style="font-size:0.85rem;color:#6B6B6B;">The original sci-fi novel exploring creation, responsibility, and what it means to be human.</p><div class="book-price">$9.99</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div><div class="book-card"><img src="xavier_images/mockingbird.jpg" alt="To Kill a Mockingbird"><div class="book-card-body"><h3>To Kill a Mockingbird</h3><p class="book-author">Harper Lee</p><p style="font-size:0.85rem;color:#6B6B6B;">A Pulitzer Prize-winning story of racial injustice seen through the eyes of young Scout Finch.</p><div class="book-price">$11.99</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div><div class="book-card"><div class="book-cover-placeholder">&#128218;</div><div class="book-card-body"><h3>Pride and Prejudice</h3><p class="book-author">Jane Austen</p><p style="font-size:0.85rem;color:#6B6B6B;">A witty exploration of manners, marriage, and social class in early 19th-century England.</p><div class="book-price">$8.99</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div><div class="book-card"><div class="book-cover-placeholder">&#128218;</div><div class="book-card-body"><h3>Crime and Punishment</h3><p class="book-author">Fyodor Dostoevsky</p><p style="font-size:0.85rem;color:#6B6B6B;">A psychological portrait of a student who commits a murder and is tormented by guilt.</p><div class="book-price">$10.49</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div><div class="book-card"><div class="book-cover-placeholder">&#128218;</div><div class="book-card-body"><h3>Jane Eyre</h3><p class="book-author">Charlotte Bronte</p><p style="font-size:0.85rem;color:#6B6B6B;">The passionate coming-of-age story of an orphaned governess and her complex employer.</p><div class="book-price">$9.49</div><a href="cart.html" class="btn btn-brown">Add to Cart</a></div></div>
+      </div>
+    </div>
+
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col"><h4>Pageturner Books</h4><p>Your local independent bookstore committed to connecting readers with stories that matter.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="fiction.html">Fiction</a></li><li><a href="nonfiction.html">Non-Fiction</a></li><li><a href="classics.html">Classics</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Credits</h4><p>Book covers from <a href="https://www.goodreads.com" target="_blank">Goodreads</a> and <a href="https://www.amazon.ca" target="_blank">Amazon.ca</a>. Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p></div>
+    </div>
+    <div class="footer-bottom"><p>&#169; 2026 Pageturner Books (Educational Project) &#8212; CSSD 1202</p></div>
+  </footer>
+  <script>
+    document.getElementById("menuToggle").addEventListener("click",function(){
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+  </script>
+</body>
+</html>

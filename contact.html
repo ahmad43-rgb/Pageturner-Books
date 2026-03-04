@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Pageturner Books</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="site-title">Pageturner Books</div>
+        <div class="site-tagline">Your Gateway to Literary Adventures</div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="fiction.html">Fiction</a>
+        <a href="nonfiction.html">Non-Fiction</a>
+        <a href="classics.html">Classics</a>
+        <a href="cart.html">Cart</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="page-banner"><h2>Contact Us</h2><p>We'd love to hear from you!</p></div>
+    <div class="section">
+      <div class="contact-grid">
+        <div>
+          <div class="info-box">
+            <h3>Get in Touch</h3>
+            <h4 style="color:#8B4513;margin-bottom:0.4rem;">Store Location</h4>
+            <address style="font-style:normal;line-height:1.9;margin-bottom:1rem;">
+              Pageturner Books<br>123 Literary Lane<br>Booktown, BK 12345<br>Canada
+            </address>
+            <h4 style="color:#8B4513;margin-bottom:0.4rem;">Contact Information</h4>
+            <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@pageturnerbooks.com">info@pageturnerbooks.com</a></p>
+            <p><strong>Support:</strong> <a href="mailto:support@pageturnerbooks.com">support@pageturnerbooks.com</a></p>
+          </div>
+          <div class="info-box">
+            <h3>Business Hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday &ndash; Friday</td><td>9:00 AM &ndash; 8:00 PM</td></tr>
+              <tr><td>Saturday</td><td>10:00 AM &ndash; 6:00 PM</td></tr>
+              <tr><td>Sunday</td><td>11:00 AM &ndash; 5:00 PM</td></tr>
+            </table>
+          </div>
+          <div class="social-aside">
+            <h3>Connect With Us</h3>
+            <p>Follow us for daily book recommendations and literary news!</p>
+            <ul class="social-list">
+              <li>Facebook: @PageturnerBooks</li>
+              <li>Instagram: @pageturner_books</li>
+              <li>Twitter: @PageturnerBks</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h2 class="section-title">Send Us a Message</h2>
+          <p><em>Fill out the form below and we'll get back to you as soon as possible.</em></p>
+          <form action="#" method="post">
+            <fieldset>
+              <legend>Your Information</legend>
+              <label for="name">Name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" required placeholder="Your full name">
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+            </fieldset>
+            <fieldset>
+              <legend>Your Message</legend>
+              <label for="subject">Subject <span class="req">*</span></label>
+              <select id="subject" name="subject" required>
+                <option value="">-- Please Select --</option>
+                <option value="general">General Inquiry</option>
+                <option value="order">Order Question</option>
+                <option value="recommendation">Book Recommendation</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+              </select>
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="6" required placeholder="Please enter your message here..."></textarea>
+              <label>Priority Level</label>
+              <div class="radio-group">
+                <label><input type="radio" name="priority" value="low" checked> Low</label>
+                <label><input type="radio" name="priority" value="medium"> Medium</label>
+                <label><input type="radio" name="priority" value="high"> High</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Communication Preferences</legend>
+              <label>How would you like us to respond?</label>
+              <div class="checkbox-group">
+                <label><input type="checkbox" name="response" value="email" checked> Email</label>
+                <label><input type="checkbox" name="response" value="phone"> Phone</label>
+              </div>
+              <label for="best-time">Best Time to Contact (if by phone)</label>
+              <input type="time" id="best-time" name="best-time" style="width:200px;">
+              <div style="margin-top:1rem;">
+                <label style="display:flex;align-items:center;gap:0.5rem;font-weight:400;">
+                  <input type="checkbox" name="newsletter" value="yes">
+                  Sign me up for the Pageturner Books newsletter
+                </label>
+              </div>
+            </fieldset>
+            <div class="form-actions">
+              <input type="submit" value="Send Message" class="btn btn-brown">
+              <input type="reset" value="Clear Form" class="btn btn-secondary">
+            </div>
+            <p class="required-note"><span class="req">*</span> Required fields</p>
+          </form>
+        </div>
+      </div>
+      <div style="margin-top:2rem;">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-item"><h3>How long does shipping take?</h3><p>Standard shipping typically takes 5-7 business days. Express and overnight options are also available.</p></div>
+        <div class="faq-item"><h3>What is your return policy?</h3><p>We accept returns within 30 days of purchase for a full refund, provided the books are in their original condition.</p></div>
+        <div class="faq-item"><h3>Can I get a book recommendation?</h3><p>Absolutely! Contact us with your reading preferences and we'll be happy to suggest books you might enjoy.</p></div>
+      </div>
+    </div>
+
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col"><h4>Pageturner Books</h4><p>Your local independent bookstore committed to connecting readers with stories that matter.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="fiction.html">Fiction</a></li><li><a href="nonfiction.html">Non-Fiction</a></li><li><a href="classics.html">Classics</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Credits</h4><p>Book covers from <a href="https://www.goodreads.com" target="_blank">Goodreads</a> and <a href="https://www.amazon.ca" target="_blank">Amazon.ca</a>. Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p></div>
+    </div>
+    <div class="footer-bottom"><p>&#169; 2026 Pageturner Books (Educational Project) &#8212; CSSD 1202</p></div>
+  </footer>
+  <script>
+    document.getElementById("menuToggle").addEventListener("click",function(){
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+  </script>
+</body>
+</html>

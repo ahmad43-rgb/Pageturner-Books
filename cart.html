@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Pageturner Books</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="site-title">Pageturner Books</div>
+        <div class="site-tagline">Your Gateway to Literary Adventures</div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="fiction.html">Fiction</a>
+        <a href="nonfiction.html">Non-Fiction</a>
+        <a href="classics.html">Classics</a>
+        <a href="cart.html" class="active">Cart</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="page-banner"><h2>Your Cart</h2><p>Review your selected books before checking out.</p></div>
+    <div class="section">
+      <div class="cart-layout">
+        <div>
+          <table class="cart-table">
+            <thead><tr><th>Book</th><th>Category</th><th>Price</th><th>Qty</th><th>Subtotal</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="Book"><div class="cart-book-info"><img src="xavier_images/gatsby.jpg" alt="The Great Gatsby"><span>The Great Gatsby</span></div></td>
+                <td data-label="Category">Classics</td>
+                <td data-label="Price">$12.99</td>
+                <td data-label="Qty">1</td>
+                <td data-label="Subtotal">$12.99</td>
+              </tr>
+              <tr>
+                <td data-label="Book"><div class="cart-book-info"><img src="xavier_images/1984.jpg" alt="1984"><span>1984</span></div></td>
+                <td data-label="Category">Fiction</td>
+                <td data-label="Price">$10.99</td>
+                <td data-label="Qty">1</td>
+                <td data-label="Subtotal">$10.99</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="margin-top:1rem;font-size:0.9rem;color:#6B6B6B;"><em>Note: This cart is for demonstration purposes. Interactive functionality will be added in Phase 3.</em></p>
+        </div>
+        <aside>
+          <div class="order-summary-box">
+            <h3>Order Summary</h3>
+            <div class="summary-row"><span>Items (2)</span><span>$23.98</span></div>
+            <div class="summary-row"><span>Shipping</span><span>$4.99</span></div>
+            <div class="summary-row"><span>Tax (HST 13%)</span><span>$3.12</span></div>
+            <div class="summary-row total"><span>Total</span><span>$32.09</span></div>
+            <a href="contact.html" class="btn btn-brown">Proceed to Checkout</a>
+            <a href="index.html" class="btn btn-secondary" style="width:100%;text-align:center;display:block;margin-top:0.5rem;">Continue Shopping</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col"><h4>Pageturner Books</h4><p>Your local independent bookstore committed to connecting readers with stories that matter.</p></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="fiction.html">Fiction</a></li><li><a href="nonfiction.html">Non-Fiction</a></li><li><a href="classics.html">Classics</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Credits</h4><p>Book covers from <a href="https://www.goodreads.com" target="_blank">Goodreads</a> and <a href="https://www.amazon.ca" target="_blank">Amazon.ca</a>. Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.</p></div>
+    </div>
+    <div class="footer-bottom"><p>&#169; 2026 Pageturner Books (Educational Project) &#8212; CSSD 1202</p></div>
+  </footer>
+  <script>
+    document.getElementById("menuToggle").addEventListener("click",function(){
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+  </script>
+</body>
+</html>
